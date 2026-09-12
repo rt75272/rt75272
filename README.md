@@ -13,8 +13,8 @@
 </p>
 <h2 align="left">🎓 Education</h2>
 <p align="left">
-  🤖 <i>MS in Artificial Intelligence &amp; Machine Learning (AI/ML).</i><br/>
-  💻 <i>BS in Computer Science.</i><br/>
+  🤖 <i>Master of Science in Artificial Intelligence &amp; Machine Learning (AI/ML).</i><br/>
+  💻 <i>Bachelor of Science in Computer Science.</i><br/>
   🛡️ <i>Graduate Certificate in Cyber Security.</i></br>
   📊 <i>Certificate in Data Science.</i></br>
   🤖 <i>Looking to start a PhD emphasizing on Artificial Intelligence in 2027.</i><br/>
@@ -26,7 +26,7 @@ Here are some ideas to get you started: -->
 <h2 align="left">➕ Additional</h2>
 <p align="left">
   🌱 <i>I’m currently working on, learning about, and looking to collaborate on AI/ML.</i><br/>
-  💬 <i>Ask me about software development with AI/ML.</i><br/>
+  💬 <i>Ask me about AI/ML development.</i><br/>
   📫 <i>How to reach me: rt75272@gmail.com.</i>
 </p>
 
