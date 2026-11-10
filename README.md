@@ -11,18 +11,6 @@
   <img src="pictures/css.png" alt="CSS" width="4.25%"/>
   <img src="pictures/js.png" alt="JS" width="4.875%"/>
 </p>
-<h2 align="left">👋 About Me</h2>
-<p align="left">
-  I'm Ryan Thompson, an AI Data Moderator at Augmodo with a background in computer science and a focus on artificial intelligence and machine learning.<br/>
-  I enjoy building projects that explore practical applications of AI/ML.
-</p>
-
-<h2 align="left">🚀 Featured Projects</h2>
-<ul>
-  <li><a href="https://github.com/rt75272/Auto_Caption">Auto Caption</a> — Automatically captions bay images, including out-of-stock images.</li>
-  <li><a href="https://github.com/rt75272/Artificial_Intelligence">Artificial Intelligence</a> — My personal website featuring projects and topics in AI.</li>
-  <li><a href="https://github.com/rt75272/LLM-GMP">LLM-GMP</a> — Explores large language models for zero-shot learning on graphs.</li>
-</ul>
 
 <h2 align="left">🎓 Education</h2>
 <p align="left">
