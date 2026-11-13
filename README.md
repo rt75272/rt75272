@@ -14,11 +14,11 @@
 
 <h2 align="left">🎓 Education</h2>
 <p align="left">
-  🤖 <i>Master of Science in Artificial Intelligence &amp; Machine Learning (AI/ML).</i><br/>
-  💻 <i>Bachelor of Science in Computer Science.</i><br/>
-  🛡️ <i>Graduate Certificate in Cyber Security.</i></br>
-  📊 <i>Certificate in Data Science.</i></br>
-  🤖 <i>Looking to start a PhD emphasizing on Artificial Intelligence in 2027.</i><br/>
+  🤖 <i>PhD in Artificial Intelligence - In Progress.</i><br/>
+  🤖 <i>Master of Science in Artificial Intelligence &amp; Machine Learning (AI/ML) - 2025.</i><br/>
+  💻 <i>Bachelor of Science in Computer Science - 2021.</i><br/>
+  🛡️ <i>Graduate Certificate in Cyber Security - 2026.</i></br>
+  📊 <i>Certificate in Data Science - 2021.</i></br>
 </p>
 
 <!-- **rt75272/rt75272** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
