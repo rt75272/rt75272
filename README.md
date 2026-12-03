@@ -30,7 +30,9 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
 
 <h2 align="center">About</h2>
 <p align="center">
-  I'm focused on <strong>AI/ML development</strong> and continuing to grow my knowledge across artificial intelligence, machine learning, and computer science. I'm open to collaborating on all AI/ML projects.
+  I'm focused on <strong>AI/ML development</strong> and continuing to grow<br/>
+  my knowledge across artificial intelligence, machine learning,<br/>
+  and computer science. I'm open to collaborating on all AI/ML projects.
 </p>
 
 <div align="center">
