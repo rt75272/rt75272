@@ -28,7 +28,7 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
 
 ## About
 
-I'm focused on **AI/ML development** and continuing to grow my knowledge across artificial intelligence, machine learning, and computer science. I'm open to collaborating on AI/ML projects.
+I'm focused on **AI/ML development** and continuing to grow my knowledge across artificial intelligence, machine learning, and computer science. I'm open to collaborating on all AI/ML projects.
 
 
 
@@ -42,13 +42,12 @@ I'm focused on **AI/ML development** and continuing to grow my knowledge across 
 | BS in Computer Science | 2021 |
 | Certificate in Data Science | 2021 |
 
-## GitHub
+<!-- ## GitHub
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=rt75272&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Ryan's GitHub statistics"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rt75272&layout=compact&hide_border=true&theme=transparent" alt="Most-used programming languages on GitHub"/>
-</div>
-
+</div> -->
 &nbsp;
 <div align="center">
   <i>Have an AI/ML idea or want to collaborate? <a href="mailto:rt75272@gmail.com">Let's talk.</a></i>
