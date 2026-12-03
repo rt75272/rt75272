@@ -4,9 +4,8 @@
 ### Artificial Intelligence · Machine Learning · Computer Science
 **PhD candidate in Artificial Intelligence**<br/>
 Exploring AI/ML and always happy to connect with fellow builders and learners.
-<!-- </div>
+</div>
 
-<h2 align="center">Technologies</h2> -->
 <p align="center">
   <img src="pictures/python_logo.png" alt="Python" height="42"/>&nbsp;&nbsp; &nbsp;&nbsp;      
   <img src="pictures/tensorflow_.png" alt="TensorFlow" height="42"/>&nbsp;&nbsp;&nbsp;&nbsp;        
