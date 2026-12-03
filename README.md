@@ -1,32 +1,55 @@
-<!--h1 align="center">Hello World 👋 I'm <a href="https://flask-1-cidy.onrender.com">Ryan</a></h1-->
-<h1 align="center">Hello World 👋 I'm Ryan</h1>
+<div align="center">
+
+# Hi, I'm Ryan 👋
+
+### Artificial Intelligence · Machine Learning · Computer Science
+
+**PhD candidate in Artificial Intelligence**<br/>
+Exploring AI/ML and always happy to connect with fellow builders and learners.
+
+[![Email](https://img.shields.io/badge/Email-Say%20hello-5865F2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rt75272@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-@rt75272-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rt75272)
+
+</div>
+  
+<h2 align="center"></h2>
+
 <p align="center">
-  <img src="pictures/git_.png" alt="Git" width="5.5%"/>
-  <img src="pictures/shell_.png" alt="Shell" width="5%"/>
-  <img src="pictures/linux_logo_.png" alt="Linux" width="5.5%"/>
-  <img src="pictures/java.png" alt="Java" width="4%"/>
-  <img src="pictures/python_logo.png" alt="Python" width="6%"/>
-  <img src="pictures/tensorflow_.png" alt="Tensorflow" width="5%"/>
-  <img src="pictures/html.png" alt="HTML" width="4.85%"/>
-  <img src="pictures/css.png" alt="CSS" width="4.25%"/>
-  <img src="pictures/js.png" alt="JS" width="4.875%"/>
+  <img src="pictures/python_logo.png" alt="Python" height="34"/>
+  <img src="pictures/tensorflow_.png" alt="TensorFlow" height="34"/>
+  <img src="pictures/java.png" alt="Java" height="34"/>
+  <img src="pictures/js.png" alt="JavaScript" height="34"/>
+  <img src="pictures/html.png" alt="HTML" height="34"/>
+  <img src="pictures/css.png" alt="CSS" height="34"/>
+  <img src="pictures/linux_logo_.png" alt="Linux" height="34"/>
+  <img src="pictures/git_.png" alt="Git" height="34"/>
+  <img src="pictures/shell_.png" alt="Shell" height="34"/>
 </p>
 
-<h2 align="left">🎓 Education</h2>
-<p align="left">
-  🤖 <i>PhD in Artificial Intelligence - In Progress.</i><br/>
-  🤖 <i>Master of Science in Artificial Intelligence &amp; Machine Learning (AI/ML) - 2025.</i><br/>
-  💻 <i>Bachelor of Science in Computer Science - 2021.</i><br/>
-  🛡️ <i>Graduate Certificate in Cyber Security - 2026.</i></br>
-  📊 <i>Certificate in Data Science - 2021.</i></br>
-</p>
+## About
 
-<!-- **rt75272/rt75272** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm focused on **AI/ML development** and continuing to grow my knowledge across artificial intelligence, machine learning, and computer science. I'm open to collaborating on AI/ML projects.
 
-Here are some ideas to get you started: -->
-<h2 align="left">➕ Additional</h2>
-<p align="left">
-  🌱 <i>I’m currently working on, learning about, and looking to collaborate on AI/ML.</i><br/>
-  💬 <i>Ask me about AI/ML development.</i><br/>
-  📫 <i>How to reach me: rt75272@gmail.com.</i>
-</p>
+
+
+## Education
+
+| Program | Year / status |
+| --- | :---: |
+| PhD in Artificial Intelligence | In progress |
+| MS in Artificial Intelligence & Machine Learning | 2025 |
+| Graduate Certificate in Cyber Security | 2026 |
+| BS in Computer Science | 2021 |
+| Certificate in Data Science | 2021 |
+
+## GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rt75272&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Ryan's GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rt75272&layout=compact&hide_border=true&theme=transparent" alt="Most-used programming languages on GitHub"/>
+</div>
+
+&nbsp;
+<div align="center">
+  <i>Have an AI/ML idea or want to collaborate? <a href="mailto:rt75272@gmail.com">Let's talk.</a></i>
+</div>
