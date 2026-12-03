@@ -35,13 +35,13 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
 </p>
 
 <div align="center">
-  <i>Have an AI/ML idea or want to collaborate? <a href="mailto:rt75272@gmail.com">Let's talk.</a></i>
-</div>
-&nbsp;  
-
-<div align="center">
 
 [![Email](https://img.shields.io/badge/Email-Say%20hello-5865F2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rt75272@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-@rt75272-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rt75272)
 
 </div>
+
+<div align="center">
+  <i>Have an AI/ML idea or want to collaborate? <a href="mailto:rt75272@gmail.com">Let's talk.</a></i>
+</div>
+&nbsp;  
