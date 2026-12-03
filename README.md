@@ -11,8 +11,7 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
 [![GitHub](https://img.shields.io/badge/GitHub-@rt75272-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rt75272)
 
 </div>
-  
-<h2 align="center"></h2>
+<h2 align="center">Areas &amp; Tools</h2>
 
 <p align="center">
   <img src="pictures/python_logo.png" alt="Python" height="34"/>
@@ -26,21 +25,24 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
   <img src="pictures/shell_.png" alt="Shell" height="34"/>
 </p>
 
-## About
+<h2 align="center">About</h2>
 
-I'm focused on **AI/ML development** and continuing to grow my knowledge across artificial intelligence, machine learning, and computer science. I'm open to collaborating on all AI/ML projects.
+<p align="center">
+  I'm focused on <strong>AI/ML development</strong> and continuing to grow my knowledge across artificial intelligence, machine learning, and computer science. I'm open to collaborating on all AI/ML projects.
+</p>
 
 
 
-## Education
+<h2 align="center">Education</h2>
 
-| Program | Year / status |
-| --- | :---: |
-| PhD in Artificial Intelligence | In progress |
-| MS in Artificial Intelligence & Machine Learning | 2025 |
-| Graduate Certificate in Cyber Security | 2026 |
-| BS in Computer Science | 2021 |
-| Certificate in Data Science | 2021 |
+<table align="center">
+  <tr><th align="center">Program</th><th align="center">Year / status</th></tr>
+  <tr><td>PhD in Artificial Intelligence</td><td align="center">In progress</td></tr>
+  <tr><td>MS in Artificial Intelligence &amp; Machine Learning</td><td align="center">2025</td></tr>
+  <tr><td>Graduate Certificate in Cyber Security</td><td align="center">2026</td></tr>
+  <tr><td>BS in Computer Science</td><td align="center">2021</td></tr>
+  <tr><td>Certificate in Data Science</td><td align="center">2021</td></tr>
+</table>
 
 <!-- ## GitHub
 
