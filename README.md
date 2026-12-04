@@ -2,7 +2,7 @@
 
 <h1> Hi, I'm Ryan 👋</h1>
 <h3> PhD candidate in Artificial Intelligence</h3>
-<h3> Artificial Intelligence · Machine Learning · Computer Science</h3>
+<p><i>Artificial Intelligence · Machine Learning · Computer Science</i></p>
 
 
 <p align="center">
