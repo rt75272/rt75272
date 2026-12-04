@@ -21,7 +21,7 @@
 <p>
   <img align="left" src="pictures/cumberlands_logo.jpeg" alt="University of the Cumberlands" width="120"/>
   &nbsp; <strong>Doctor of Philosophy in Artificial Intelligence</strong><br/>
-  &nbsp; <i>University of The Cumberlands</i><br/>
+  &nbsp; <i>University of the Cumberlands</i><br/>
   &nbsp; January 2027 - May 2032<br/>
   &nbsp; GPA: 4.0
   <br clear="left"/>
