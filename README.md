@@ -1,11 +1,10 @@
 <div align="center">
 
-# Hi, I'm Ryan 👋
-### PhD candidate in Artificial Intelligence
-### Artificial Intelligence · Machine Learning · Computer Science
-
+<h3> Hi, I'm Ryan 👋 </h3>
+<h4> PhD candidate in Artificial Intelligence</h4>
+<h4> Artificial Intelligence · Machine Learning · Computer Science</h4>
 Exploring AI/ML and always happy to connect with fellow builders and learners.
-</div>
+</div></br>
 
 <p align="center">
   <img src="pictures/python_logo.png" alt="Python" height="42"/>&nbsp;&nbsp; &nbsp;&nbsp;      
@@ -18,53 +17,48 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
   <img src="pictures/git_.png" alt="Git" height="42"/>&nbsp;&nbsp;&nbsp;&nbsp;        
   <img src="pictures/shell_.png" alt="Shell" height="42"/>
 </p>
-
-<h2 align="center">Education</h2>
-<table align="center">
-  <tbody>
-    <tr>
-      <td align="center" width="25%"><img src="pictures/cumberlands_logo.jpeg" alt="University of the Cumberlands" width="120"/></td>
-      <td><strong>Doctor of Philosophy in Artificial Intelligence</strong><br/>
-        <i>The University of The Cumberlands</i><br/>
-        January 2027 - May 2032<br/>
-        GPA: 4.0
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="25%"><img src="pictures/CSUG.jpg" alt="Colorado State University Global" width="120"/></td>
-      <td><strong>Graduate Certificate in Cyber Security</strong><br/>
-        <i>Colorado State University Global</i><br/>
-        June 2025 - July 2026<br/>
-        GPA: 4.0
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="25%"><img src="pictures/CSUG.jpg" alt="Colorado State University Global" width="120"/></td>
-      <td><strong>Master of Science in Artificial Intelligence and Machine Learning</strong><br/>
-        <i>Colorado State University Global</i><br/>
-        December 2023 - May 2025<br/>
-        GPA: 3.8
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="25%"><img src="pictures/bsu.png" alt="Boise State University" width="120"/></td>
-      <td><strong>Certificate in Data Science</strong><br/>
-        <i>Boise State University</i><br/>
-        August 2019 - May 2021<br/>
-        GPA: 3.1
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="25%"><img src="pictures/bsu.png" alt="Boise State University" width="120"/></td>
-      <td><strong>Bachelor of Science in Computer Science</strong><br/>
-        <i>Boise State University</i><br/>
-        August 2016 - May 2021<br/>
-        GPA: 3.1
-      </td>
-    </tr>
-  </tbody>
-</table>
-<hr></br>
+</br>
+<p>
+  <img align="left" src="pictures/cumberlands_logo.jpeg" alt="University of the Cumberlands" width="120"/>
+  &nbsp; <strong>Doctor of Philosophy in Artificial Intelligence</strong><br/>
+  &nbsp; <i>The University of The Cumberlands</i><br/>
+  &nbsp; January 2027 - May 2032<br/>
+  &nbsp; GPA: 4.0
+  <br clear="left"/>
+</p>
+<p>
+  <img align="left" src="pictures/CSUG.jpg" alt="Colorado State University Global" width="120"/>
+  &nbsp; <strong>Graduate Certificate in Cyber Security</strong><br/>
+  &nbsp; <i>Colorado State University Global</i><br/>
+  &nbsp; June 2025 - July 2026<br/>
+  &nbsp; GPA: 4.0
+  <br clear="left"/>
+</p>
+<p>
+  <img align="left" src="pictures/CSUG.jpg" alt="Colorado State University Global" width="120"/>
+  &nbsp; <strong>Master of Science in Artificial Intelligence and Machine Learning</strong><br/>
+  &nbsp; <i>Colorado State University Global</i><br/>
+  &nbsp; December 2023 - May 2025<br/>
+  &nbsp; GPA: 3.8
+  <br clear="left"/>
+</p>
+<p>
+  <img align="left" src="pictures/bsu.png" alt="Boise State University" width="120"/>
+  &nbsp; <strong>Certificate in Data Science</strong><br/>
+  &nbsp; <i>Boise State University</i><br/>
+  &nbsp; August 2019 - May 2021<br/>
+  &nbsp; GPA: 3.1
+  <br clear="left"/>
+</p>
+<p>
+  <img align="left" src="pictures/bsu.png" alt="Boise State University" width="120"/>
+  &nbsp; <strong>Bachelor of Science in Computer Science</strong><br/>
+  &nbsp; <i>Boise State University</i><br/>
+  &nbsp; August 2016 - May 2021<br/>
+  &nbsp; GPA: 3.1
+  <br clear="left"/>
+</p>
+</br>
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-Say%20hello-5865F2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rt75272@gmail.com)
