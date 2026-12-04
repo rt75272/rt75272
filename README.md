@@ -1,10 +1,9 @@
 <div align="center">
 
-<h3> Hi, I'm Ryan 👋 </h3>
-<h4> PhD candidate in Artificial Intelligence</h4>
-<h4> Artificial Intelligence · Machine Learning · Computer Science</h4>
-Exploring AI/ML and always happy to connect with fellow builders and learners.
-</div></br>
+<h1> Hi, I'm Ryan 👋</h1>
+<h3> PhD candidate in Artificial Intelligence</h3>
+<h3> Artificial Intelligence · Machine Learning · Computer Science</h3>
+
 
 <p align="center">
   <img src="pictures/python_logo.png" alt="Python" height="42"/>&nbsp;&nbsp; &nbsp;&nbsp;      
@@ -17,7 +16,8 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
   <img src="pictures/git_.png" alt="Git" height="42"/>&nbsp;&nbsp;&nbsp;&nbsp;        
   <img src="pictures/shell_.png" alt="Shell" height="42"/>
 </p>
-</br>
+</div>
+<h2 align="left">Education</h2>
 <p>
   <img align="left" src="pictures/cumberlands_logo.jpeg" alt="University of the Cumberlands" width="120"/>
   &nbsp; <strong>Doctor of Philosophy in Artificial Intelligence</strong><br/>
@@ -58,7 +58,8 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
   &nbsp; GPA: 3.1
   <br clear="left"/>
 </p>
-</br>
+
+<h2 align="center">Links & Contact</h2>
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-Say%20hello-5865F2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rt75272@gmail.com)
@@ -71,6 +72,6 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
 </div>
 
 <div align="center">
+  <i>Exploring AI/ML and always happy to connect with fellow builders and learners!</i></br>
   <i>Have an idea or want to collaborate? <a href="mailto:rt75272@gmail.com">Let's talk.</a></i>
 </div>
-&nbsp;  
