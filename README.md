@@ -19,14 +19,13 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
 </p>
 
 <h2 align="center">Education</h2>
-<table align="center" border="0">
-  <tr style="border: none;"><th align="center" style="border: none;">Program</th><th align="center" style="border: none;">Year / Status</th></tr>
-  <tr style="border: none;"><td style="border: none;">PhD in Artificial Intelligence</td><td align="center" style="border: none;">In-progress</td></tr>
-  <tr style="border: none;"><td style="border: none;">MS in Artificial Intelligence &amp; Machine Learning</td><td align="center" style="border: none;">2025</td></tr>
-  <tr style="border: none;"><td style="border: none;">Graduate Certificate in Cyber Security</td><td align="center" style="border: none;">2026</td></tr>
-  <tr style="border: none;"><td style="border: none;">BS in Computer Science</td><td align="center" style="border: none;">2021</td></tr>
-  <tr style="border: none;"><td style="border: none;">Certificate in Data Science</td><td align="center" style="border: none;">2021</td></tr>
-</table>
+<p align="center">
+  PhD in Artificial Intelligence &mdash; In-progress<br/>
+  MS in Artificial Intelligence &amp; Machine Learning &mdash; 2025<br/>
+  Graduate Certificate in Cyber Security &mdash; 2026<br/>
+  BS in Computer Science &mdash; 2021<br/>
+  Certificate in Data Science &mdash; 2021
+</p>
 
 <h2 align="center">About</h2>
 <p align="center">
