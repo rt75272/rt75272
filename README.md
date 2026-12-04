@@ -20,7 +20,7 @@ Exploring AI/ML and always happy to connect with fellow builders and learners.
 
 <h2 align="center">Education</h2>
 <p align="center">
-  PhD in Artificial Intelligence &mdash; In-progress<br/>
+  PhD in Artificial Intelligence &mdash; In-Progress<br/>
   MS in Artificial Intelligence &amp; Machine Learning &mdash; 2025<br/>
   Graduate Certificate in Cyber Security &mdash; 2026<br/>
   BS in Computer Science &mdash; 2021<br/>
