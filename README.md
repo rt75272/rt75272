@@ -1,8 +1,7 @@
 <div align="center">
 
 <h1> Hi, I'm Ryan 👋</h1>
-<h3> PhD candidate in Artificial Intelligence</h3>
-<p><i>Artificial Intelligence · Machine Learning · Computer Science</i></p>
+<h3><i>Artificial Intelligence · Machine Learning · Computer Science</i></h3>
 
 
 <p align="center">
