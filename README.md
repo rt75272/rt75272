@@ -71,6 +71,5 @@
 </div>
 
 <div align="center">
-  <i>Exploring AI/ML and always happy to connect with fellow builders and learners!</i></br>
-  <i>Have an idea or want to collaborate? <a href="mailto:rt75272@gmail.com">Let's talk.</a></i>
+  <i>Open to connecting and collaborating with fellow builders and learners. Reach out anytime! <a href="mailto:rt75272@gmail.com">Let's talk.</a></i>
 </div>
