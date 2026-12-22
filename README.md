@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1> Hi, I'm Ryan 👋</h1>
-<h3><i>Artificial Intelligence· Computer Science · Data Science</i></h3>
+<h3><i>Artificial Intelligence · Computer Science · Data Science</i></h3>
 
 
 <p align="center">
